@@ -12,3 +12,4 @@
      * https://business.instagram.com/advertising/
   * Facebook
      * https://www.facebook.com/business/help/257808937971866?helpref=faq_content
+     * [Instream Spec](https://www.facebook.com/business/help/1199881793491951?helpref=faq_content)
